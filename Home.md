@@ -1,5 +1,3 @@
-# Welcome to the camera_awesome wiki!
-
 ## Handle photo size 
 You can keep all available photo sizes by implementing **_selectDefaultSize_**.
 Because every devices has differents photos sizes we have to wait our plugin has init to give you all available formats.
